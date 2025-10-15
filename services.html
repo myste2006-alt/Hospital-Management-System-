@@ -1,56 +1,211 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hospital Management System</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - MediCare+ Hospital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="scroll.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 </head>
+
 <body>
 
-  <!-- Navbar -->
-  <header>
-    <nav class="navbar">
-      <h2 class="logo">🏥 MyHospital</h2>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="departments.html">Departments</a></li>
-        <li><a href="doctors.html">Doctors</a></li>
-        <li><a href="patients.html">Patients</a></li>
-        <li><a href="appointment.html">Appointment</a></li>
-        <li><a href="billing.html">Billing</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-        <li><a href="careers.html">Careers</a></li>
-        <li><a href="login.html">Login</a></li>
-        <li><a href="register.html">Register</a></li>
-        <li><a href="dashboard.html">Dashboard</a></li>
-      </ul>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary fs-4" href="index.html">
+                <i class="fa-solid fa-hospital"></i> MediCare+
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctor.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="appointment.html" class="btn btn-danger ms-3">Book Appointment</a>
+            </div>
+        </div>
     </nav>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <h1>Welcome to MyHospital</h1>
-    <p>Your health, our priority 💙</p>
-    <a href="appointment.html" class="btn">Book Your Time</a>
-  </section>
+    <!-- Page Header -->
+    <header class="bg-light text-center py-5">
+        <div class="container">
+            <h1 class="fw-bold">Our Medical Services</h1>
+            <p class="text-muted">Comprehensive healthcare solutions designed for your well-being.</p>
+        </div>
+    </header>
 
-  <!-- Content -->
-  <main>
-    <section class="content">
-      <h2>Services</h2>
-      <p>We provide world-class healthcare services with expert doctors, modern technology, and compassionate care.</p>
+    <!-- Services Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Cardiology -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-heart-pulse fa-4x text-primary"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">Cardiology</h4>
+                                    <p class="text-muted">Our cardiology department provides state-of-the-art diagnostic
+                                        tests, treatment for heart diseases, and long-term care plans. From ECG to
+                                        advanced surgeries, your heart health is in safe hands.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Neurology -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-brain fa-4x text-success"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">Neurology</h4>
+                                    <p class="text-muted">We offer expert diagnosis and treatment for neurological
+                                        disorders such as epilepsy, Parkinson’s, stroke, and headaches, using modern
+                                        imaging and therapies for complete patient care.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pediatrics -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-baby fa-4x text-warning"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">Pediatrics</h4>
+                                    <p class="text-muted">Our pediatric department provides compassionate care for
+                                        children, including vaccinations, growth monitoring, nutrition guidance, and
+                                        specialized treatment for child illnesses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orthopedics -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-bone fa-4x text-danger"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">Orthopedics</h4>
+                                    <p class="text-muted">Expert care for bones, joints, and muscles. We handle
+                                        fractures, arthritis, joint replacements, and sports injuries with the latest
+                                        surgical techniques and rehabilitation plans.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-hospital-user fa-4x text-danger"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">Emergency Care</h4>
+                                    <p class="text-muted">Our emergency department is open 24/7 with highly trained
+                                        doctors and staff, equipped to handle accidents, strokes, heart attacks, and all
+                                        critical situations promptly.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General Checkup -->
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4 text-center p-3">
+                                <i class="fa-solid fa-stethoscope fa-4x text-info"></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="fw-bold">General Checkup</h4>
+                                    <p class="text-muted">Stay healthy with our preventive checkups, including blood
+                                        tests, health screenings, physical exams, and counseling to detect and prevent
+                                        illnesses early.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
     </section>
-  </main>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 MyHospital | All Rights Reserved</p>
-  </footer>
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white pt-5">
+        <div class="container">
+            <div class="row">
+                <!-- About -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold text-primary">MediCare+ Hospital</h5>
+                    <p>Delivering world-class healthcare with advanced medical facilities and compassionate doctors.</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold text-primary">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold text-primary">Contact Info</h5>
+                    <p><i class="fa-solid fa-location-dot me-2"></i>123 Main Street, City, Country</p>
+                    <p><i class="fa-solid fa-phone me-2"></i>+91 98765 43210</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i>info@medicare.com</p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center pb-3">&copy; 2025 MediCare+ Hospital. All Rights Reserved.</div>
+        </div>
+    </footer>
 
+    <!-- Scroll to Top Button -->
+    <button onclick="scrollToTop()" id="scrollBtn" class="btn btn-primary">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

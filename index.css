@@ -1,0 +1,301 @@
+/* Custom Styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+
+.hero-section {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.872),
+      rgba(255, 255, 255, 0.582)
+    ),
+    url("hospital-bg.jpeg") no-repeat center center;
+  background-size: cover;
+  padding: 80px 0;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.btn-primary {
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0a58ca;
+  transform: scale(1.05);
+}
+
+.btn-outline-dark {
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn-outline-dark:hover {
+  background-color: #343a40;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Doctor Image Section */
+.doctor-photo {
+  position: relative;
+  display: inline-block;
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: float 4s ease-in-out infinite;
+}
+
+.doctor-img {
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Hover zoom effect */
+.doctor-photo:hover .doctor-img {
+  transform: scale(1.05);
+}
+
+/* About Section */
+.about-section {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+}
+
+.about-section h5 {
+  color: #dc3545;
+  font-weight: 600;
+  animation: fadeIn 1s ease forwards;
+}
+
+.about-section h2 {
+  color: #0d6efd;
+  animation: fadeIn 1s 0.2s ease forwards;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  color: #555;
+  animation: fadeIn 1s 0.4s ease forwards;
+}
+
+.about-img {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* About buttons */
+.about-section .btn {
+  margin-top: 10px;
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.about-section .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Services Section */
+.services-section {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+}
+
+.services-section h5 {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.services-section h2 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.services-section p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.service-card {
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.service-card i {
+  transition: all 0.3s ease;
+}
+
+.service-card:hover i {
+  color: #dc3545;
+}
+
+/* Doctor Preview Section */
+.doctor-preview-section {
+  background-color: #f8f9fa;
+  padding: 80px 0;
+}
+
+.doctor-preview-section h5 {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.doctor-preview-section h2 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.doctor-card {
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-img1 {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Appointment Section */
+.appointment-section {
+  background: linear-gradient(to right, #f9f9f9, #eef6ff);
+}
+
+.appointment-section h2 {
+  font-size: 2rem;
+}
+
+.appointment-section .card {
+  border-radius: 15px;
+}
+
+.appointment-section .form-control,
+.appointment-section .form-select {
+  border-radius: 10px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.appointment-section .form-control:focus,
+.appointment-section .form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+/* Contact Page */
+.contact-section h2 {
+  font-size: 2rem;
+}
+
+.contact-section .card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.contact-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-section .form-control {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.contact-section .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+/* Footer Styling */
+.footer {
+  font-size: 0.95rem;
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+}
+
+.footer a {
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.footer p i {
+  color: #0d6efd;
+}
+
+.footer .social-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  text-align: center;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  transition: all 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #fff;
+}
+
+
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

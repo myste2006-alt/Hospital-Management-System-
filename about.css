@@ -1,0 +1,168 @@
+/* -----------------------------
+   General Styling
+------------------------------ */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    padding: 15px 0;
+  }
+
+/* -----------------------------
+   Hero Section (Small Hero)
+------------------------------ */
+.small-hero {
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.6)), url('hospital-bg.jpeg') center/cover no-repeat;
+    padding: 120px 0;
+    color: #0d6efd;
+}
+
+.small-hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.small-hero p {
+    font-size: 1.2rem;
+    color: #555;
+    animation: fadeInUp 1s 0.3s ease forwards;
+}
+
+/* -----------------------------
+   About Section
+------------------------------ */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-section h2 {
+    color: #0d6efd;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.about-section p {
+    font-size: 1.05rem;
+    color: #555;
+    animation: fadeInUp 1s 0.3s ease forwards;
+}
+
+.about-photo img {
+    border-radius: 20px;
+    max-width: 100%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+
+.about-photo img:hover {
+    transform: scale(1.05);
+}
+
+/* -----------------------------
+   Mission & Vision Section
+------------------------------ */
+.mission-section {
+    padding: 80px 0;
+}
+
+.mission-section h3 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.mission-section p {
+    color: #555;
+    font-size: 1rem;
+}
+
+.mission-section .shadow {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-section .shadow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Footer Styling */
+.footer {
+    font-size: 0.95rem;
+}
+
+.footer h5 {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.footer p i {
+    color: #0d6efd;
+}
+
+.footer .social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    transition: all 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #fff;
+}
+
+
+/* -----------------------------
+   Buttons
+------------------------------ */
+.btn-primary {
+    padding: 12px 30px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0a58ca;
+    transform: scale(1.05);
+}
+
+/* -----------------------------
+   Animations
+------------------------------ */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* -----------------------------
+   Responsive Adjustments
+------------------------------ */
+@media (max-width: 768px) {
+    .small-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .small-hero p {
+        font-size: 1rem;
+    }
+}

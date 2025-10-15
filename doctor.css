@@ -1,0 +1,72 @@
+/* General Body */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+/* Hero Section */
+.small-hero {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.85),
+      rgba(255, 255, 255, 0.6)
+    ),
+    url("hospital-bg.jpeg") center/cover no-repeat;
+  padding: 120px 0;
+  color: #0d6efd;
+}
+
+.small-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.small-hero p {
+  color: #555;
+  font-size: 1.2rem;
+}
+
+/* Doctors Section */
+.doctors-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.doctors-section h5 {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.doctors-section h2 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.doctor-card {
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Social Icons */
+.doctor-card a {
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.doctor-card a:hover {
+  color: #dc3545;
+}
